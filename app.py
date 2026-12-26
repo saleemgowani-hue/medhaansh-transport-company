@@ -1055,6 +1055,7 @@ def make_pdf(d, reprint=False):
             T(516, 450, {"TBB": "TO BE BILLED (TBB)", "To Pay": "TO PAY", "Paid": "PAID"}.get(d["ftype"], d["ftype"]), 11, B)
         T(516, 477, "GST Payable on Reverse Charges", 7.8, B)
         # ---- neeche: sign ----
+        T(36, 499, "Goods accepted for carriage on the terms and conditions printed overleaf.", 7.5)
         T(40, 549, "Sign. of Consignor or his Agent", 8.5, B)
         L(345.945, 533, 495.945, 533)
         T(414.2, 549, "Receiver's Signature & Stamp", 8.5, B, "c")
@@ -1065,8 +1066,8 @@ def make_pdf(d, reprint=False):
         T(654.9, 562, "Authorized Signatory", 7.5, R, "c")
         if lr_qr_on():   # sirf online: scan karne par yahi LR phone mein khulta hai
             try:
-                _draw_qr(c, lr_qr_payload(d), 222, 492, 62, PH)
-                T(253, 562, "Scan to open LR", 6.5, B, "c")
+                _draw_qr(c, lr_qr_payload(d), 286, 492, 56, PH)
+                T(314, 558, "Scan to open LR", 6.5, B, "c")
             except Exception:
                 pass
         c.showPage()
