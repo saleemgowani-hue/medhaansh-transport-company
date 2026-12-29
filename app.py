@@ -3122,7 +3122,7 @@ login_gate()
 
 # ---------- UI ----------
 init()   # yahan, taaki saare helper functions pehle ban chuke hon (warna agla LR number galat aata tha)
-st.title("🚚 Bolkar LR Bharein")
+st.title("🎤 बोलकर या फॉर्म भरकर LR बनाएं")
 st.caption(cfg("COMPANY_NAME"))
 MENU = ["Naya LR", "Saved LR", "🚚 Truck Report", "🧾 Bill", "🗂️ Saved Bills", "🏢 Parties", "📒 LR Register", "📊 Reports", "Company Details", "🔐 Password"]
 page = st.radio("Menu", MENU, horizontal=True, key="page", label_visibility="collapsed")
